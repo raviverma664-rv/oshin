@@ -332,7 +332,14 @@ h1, h2, h3, h4, .font-serif {
     color: var(--gold);
     background: rgba(198, 167, 94, 0.05);
 }
-
+.btn-navy
+{
+    background: var(--navy);
+    color: var(--white);
+    font-weight: 600;
+    padding: 1.2rem 2.5rem;
+    box-shadow: 0 10px 30px rgba(198, 167, 94, 0.3);
+}
 .hero-motto-block {
     text-align: right;
     max-width: 300px;
